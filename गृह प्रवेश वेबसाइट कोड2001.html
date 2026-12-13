@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta name="viewport" content="width=device-width">
+<title>गृह प्रवेश वेबसाइट कोड</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1f1e1d;background:#fff;overflow-wrap:break-word}
+p,h1,h2,h3,h4,h5,h6,li,td,th,figcaption{unicode-bidi:plaintext}
+h1,h2,h3,h4,h5,h6{line-height:1.3}
+img{max-width:100%;height:auto}
+.crop{display:inline-block;position:relative;overflow:hidden;max-width:100%}
+.crop img{position:absolute;max-width:none}
+figure{margin:1.5rem 0}
+figcaption{color:#5e5d59;font-size:.875rem}
+[data-align=center]{display:block;margin-inline:auto;text-align:center}
+[data-align=right]{display:block;margin-left:auto;text-align:right}
+table{border-collapse:collapse;margin:1rem 0}
+th,td{border:1px solid #d1cfc5;padding:.4rem .6rem;vertical-align:top}
+th{background:#f5f4ed;text-align:start}
+table[data-door-borders] :is(th,td){border-width:0}
+table[data-door-borders=horizontal] :is(th,td){border-block-width:1px}
+pre,code{font-family:ui-monospace,monospace;font-size:.875em;background:#f5f4ed}
+pre{padding:1rem;white-space:pre-wrap}
+pre code{font-size:inherit}
+blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid #d1cfc5}
+li>p{margin:.25rem 0}
+li[data-checked]{list-style:none}
+li[data-checked]>:is(p,h1,h2,h3,h4,h5,h6):first-child{display:inline}
+mark{background:#fde5b4}
+mark[data-color=green]{background:#c7eac5}
+mark[data-color=blue]{background:#cfe2f9}
+mark[data-color=pink]{background:#f7d3e0}
+mark[data-color=purple]{background:#e0dcf8}
+mark[data-color=grey]{background:#e1e1de}
+mark[data-color=red]{background:#f9bebe}
+mark[data-color=orange]{background:#f7d9ca}
+mark[data-color=teal]{background:#bfeee5}
+[data-bg-deep]{color-scheme:dark;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[data-bg-deep] a[href]{color:light-dark(#00e,#9dc8f7)}
+[data-bg-deep] code{background:#fff3;background:light-dark(#f5f4ed,#fff3)}
+a mark[data-bg-deep]{text-decoration:underline}
+[data-bg-deep] figcaption{color:inherit}
+[data-bg-deep] :is(pre,:is(mark,th,[data-bg]):not([data-bg-deep])){color-scheme:light;color:#1f1e1d}
+[data-text-color=red]{color:#a42528;color:light-dark(#a42528,#f17778)}
+[data-text-color=yellow]{color:#895902;color:light-dark(#895902,#e49c06)}
+[data-text-color=green]{color:#006c10;color:light-dark(#006c10,#53c556)}
+[data-text-color=teal]{color:#006674;color:light-dark(#006674,#00c2c9)}
+[data-text-color=purple]{color:#5437b8;color:light-dark(#5437b8,#a89af0)}
+[data-text-color=grey]{color:#5e5e5e;color:light-dark(#5e5e5e,#a4a4a4)}
+[data-text-color=orange]{color:#90370f;color:light-dark(#90370f,#f18a59)}
+[data-text-color=pink]{color:#902552;color:light-dark(#902552,#ee7fac)}
+@supports not (color:light-dark(#000,#fff)){[data-bg-deep] [data-text-color]{color:inherit}}
+[data-door-font=sans]{font-family:system-ui}
+[data-door-font=serif]{font-family:Georgia}
+[data-door-font=mono]{font-family:ui-monospace}
+[data-door-font=arial]{font-family:Arial}
+[data-door-font=courier]{font-family:Courier New}
+[data-door-font=georgia]{font-family:Georgia}
+[data-door-font=helvetica]{font-family:Helvetica}
+[data-door-font=times]{font-family:Times New Roman}
+[data-door-font=verdana]{font-family:Verdana}
+</style>
+</head>
+<body>
+<h1 id="गृह-परवेश-वेबसाइट-पूरा-कोड">गृह प्रवेश वेबसाइट — पूरा कोड</h1>
+<p>नीचे का पूरा कोड कॉपी करके एक फाइल में पेस्ट करें और उसका नाम index.html रखें। फिर उसे Netlify Drop (app.netlify.com/drop) पर खींचकर डाल दें, आपको तुरंत एक लिंक मिल जाएगा जो आप सबको भेज सकते हैं।</p>
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;hi&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;गृह प्रवेश निमंत्रण — अनिल कुमार साह&lt;/title&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&amp;family=Noto+Sans+Devanagari:wght@400;600&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: &#39;Noto Sans Devanagari&#39;, sans-serif;
+    background: #7a1f1f;
+    background-image: radial-gradient(circle at top, #a52a2a, #5c1010);
+    color: #5c1010;
+    min-height: 100vh;
+    padding: 20px 12px;
+  }
+  .card {
+    max-width: 640px;
+    margin: 0 auto;
+    background: #f5a623;
+    background-image: linear-gradient(135deg, #f7b538, #f09a1a);
+    border: 4px double #7a1f1f;
+    border-radius: 14px;
+    padding: 28px 22px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  }
+  .ganesh { font-size: 28px; font-weight: 600; color: #7a1f1f; }
+  .icon { font-size: 64px; margin: 10px 0; }
+  h1 {
+    font-family: &#39;Tiro Devanagari Hindi&#39;, serif;
+    font-size: 38px;
+    color: #7a1f1f;
+    margin: 8px 0 14px;
+  }
+  .divider { color: #7a1f1f; letter-spacing: 6px; margin: 10px 0; }
+  .intro { font-size: 17px; line-height: 1.8; margin: 14px 0; }
+  .event-box {
+    border: 3px double #7a1f1f;
+    border-radius: 10px;
+    padding: 18px 12px;
+    margin: 20px 0;
+    background: rgba(255,255,255,0.25);
+  }
+  .event-box h2 { font-family: &#39;Tiro Devanagari Hindi&#39;, serif; font-size: 24px; margin-bottom: 10px; }
+  .date { font-size: 22px; font-weight: 600; margin-bottom: 10px; }
+  .slot { font-size: 18px; margin: 6px 0; }
+  .countdown {
+    background: #7a1f1f; color: #ffe9b0;
+    border-radius: 10px; padding: 12px; margin: 18px 0;
+    font-size: 18px;
+  }
+  .address h2, .host h2, .guests h2 { font-family: &#39;Tiro Devanagari Hindi&#39;, serif; font-size: 22px; margin: 18px 0 8px; }
+  .address p { font-size: 17px; line-height: 1.7; }
+  .btn {
+    display: inline-block; margin: 8px 6px; padding: 12px 22px;
+    background: #7a1f1f; color: #ffe9b0; text-decoration: none;
+    border-radius: 30px; font-size: 16px; font-weight: 600;
+  }
+  .btn:hover { background: #5c1010; }
+  .host .name { font-size: 26px; font-weight: 600; }
+  .guests p { font-size: 16px; line-height: 1.8; }
+  .footer { margin-top: 22px; font-style: italic; font-size: 16px; }
+  @media (max-width: 480px) {
+    h1 { font-size: 30px; }
+    .card { padding: 22px 14px; }
+  }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;div class=&quot;ganesh&quot;&gt;॥ श्री गणेशाय नमः ॥&lt;/div&gt;
+  &lt;div class=&quot;icon&quot;&gt;🏠&lt;/div&gt;
+  &lt;h1&gt;गृह प्रवेश पूजा&lt;/h1&gt;
+  &lt;div class=&quot;divider&quot;&gt;❖ ❖ ❖&lt;/div&gt;
+
+  &lt;p class=&quot;intro&quot;&gt;
+    परमपिता परमेश्वर की असीम अनुकम्पा से मेरे नव निर्मित भवन में
+    &lt;strong&gt;गृह प्रवेश पूजा&lt;/strong&gt; का आयोजन किया गया है।
+    अतः उक्त शुभ अवसर पर उपस्थित होकर हमें अनुगृहीत करें।
+  &lt;/p&gt;
+
+  &lt;div class=&quot;event-box&quot;&gt;
+    &lt;h2&gt;कार्यक्रम&lt;/h2&gt;
+    &lt;div class=&quot;date&quot;&gt;दिनांक 20.01.2027 (बुधवार)&lt;/div&gt;
+    &lt;div class=&quot;slot&quot;&gt;🕘 प्रातः 9:00 बजे से&lt;br&gt;रुद्राभिषेक एवं गृह प्रवेश पूजा&lt;/div&gt;
+    &lt;div class=&quot;slot&quot;&gt;🍽️ संध्या 6:00 बजे से&lt;br&gt;प्रीतिभोज&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;countdown&quot; id=&quot;countdown&quot;&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;address&quot;&gt;
+    &lt;h2&gt;स्थान&lt;/h2&gt;
+    &lt;p&gt;साह चौक, न्यू बाईपास (NH-22)&lt;br&gt;
+    ग्राम – मधुबनी, पोस्ट – पतराही&lt;br&gt;
+    मुजफ्फरपुर&lt;/p&gt;
+    &lt;a class=&quot;btn&quot; target=&quot;_blank&quot;
+       href=&quot;https://maps.app.goo.gl/YXGWgjudhYj8wm9t7&quot;&gt;📍 मैप में देखें&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;host&quot;&gt;
+    &lt;h2&gt;विनीत&lt;/h2&gt;
+    &lt;div class=&quot;name&quot;&gt;अनिल कुमार साह&lt;/div&gt;
+    &lt;a class=&quot;btn&quot; href=&quot;tel:+919835291275&quot;&gt;📞 9835291275&lt;/a&gt;
+    &lt;a class=&quot;btn&quot; href=&quot;tel:+918789003282&quot;&gt;📞 8789003282&lt;/a&gt;
+    &lt;a class=&quot;btn&quot; target=&quot;_blank&quot;
+       href=&quot;https://wa.me/919835291275?text=नमस्ते,%20मैं%20गृह%20प्रवेश%20में%20आऊँगा/आऊँगी।&quot;&gt;💬 WhatsApp पर बताएँ&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;guests&quot;&gt;
+    &lt;h2&gt;दर्शनाभिलाषी&lt;/h2&gt;
+    &lt;p&gt;सुनील साह, रंजीत साह, गुलशन, अभिषेक, हर्ष राज, उत्कर्ष, अनमोल एवं समस्त साह परिवार&lt;/p&gt;
+  &lt;/div&gt;
+
+  &lt;p class=&quot;footer&quot;&gt;आपकी उपस्थिति हमारे लिए सौभाग्य की बात होगी।&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+  const target = new Date(&#39;2027-01-20T09:00:00+05:30&#39;);
+  const el = document.getElementById(&#39;countdown&#39;);
+  function tick() {
+    const diff = target - new Date();
+    if (diff &lt;= 0) { el.textContent = &#39;🙏 शुभ अवसर आ गया है, आपका स्वागत है!&#39;; return; }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor(diff % 86400000 / 3600000);
+    const m = Math.floor(diff % 3600000 / 60000);
+    el.textContent = &#39;शुभ मुहूर्त में शेष: &#39; + d + &#39; दिन, &#39; + h + &#39; घंटे, &#39; + m + &#39; मिनट&#39;;
+  }
+  tick(); setInterval(tick, 30000);
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<h2 id="अपलोड-कैसे-करें">अपलोड कैसे करें</h2>
+<ol><li><p>ऊपर का कोड कॉपी करें और Notepad में पेस्ट करके index.html नाम से सेव करें।</p></li><li><p>उस फाइल को एक नए फोल्डर में रखें।</p></li><li><p>app.netlify.com/drop खोलें और वह फोल्डर वहाँ खींचकर छोड़ दें।</p></li><li><p>आपको एक लिंक मिलेगा, उसे WhatsApp पर सबको भेज दें।</p></li></ol>
+</body>
+</html>
